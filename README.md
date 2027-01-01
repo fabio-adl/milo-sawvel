@@ -12,9 +12,11 @@ The exhibition follows Sawvel’s work with Pathfinders and health education thr
 
 ## Research collection
 
-- [Research guide and data index](research/README.md) covers the evidence for each journey, unresolved attributions and 44 CSV files.
+[The Kowloon photographs](https://fabio-adl.github.io/milo-sawvel/#en-china) show a school and a church. [Compare the dated records](research/data/Kowloon-October-1978.csv) to see why the proposed October 24–30 visit remains open.
+
+- [Research guide and data index](research/README.md) covers the evidence for each journey, unresolved attributions and 45 CSV files.
 - [Image credits](research/data/Sawvel-image-sources.csv) connect each exhibition image to a slide filename or periodical page.
-- [Bibliography](research/data/Bibliografia-Sawvel.csv) lists 192 records. [Rescanning priorities](research/data/Redigitalizacao-Sawvel.csv) identify printed images that could benefit from better copies.
+- [Bibliography](research/data/Bibliografia-Sawvel.csv) lists 198 records. [Rescanning priorities](research/data/Redigitalizacao-Sawvel.csv) identify printed images that could benefit from better copies.
 
 The slide scans are working copies. As the Adventist Digital Library catalogs individual slides, add their permanent links to the [image credits](research/data/Sawvel-image-sources.csv) and [exhibition records](docs/credits.js). The original TIFF files remain in the archive. The repository’s [MIT license](LICENSE) covers the software. Consult the credited collections and publishers about reuse of archival images and periodicals.
 

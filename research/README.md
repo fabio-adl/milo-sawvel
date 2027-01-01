@@ -20,6 +20,12 @@ Bernie Donato’s report in the [January 1979 Southeast Asia Union Messenger](ht
 
 Sheet 047 connects [Korea-0030](../docs/midia/c1257.jpg) to Kowloon Sam Yuk Middle School and [Korea-0031](../docs/midia/c1258.jpg) to the Kowloon Seventh-day Adventist Church. The church slide bears DEC 78 W1. **A joint visit to the school on October 24–30 remains unconfirmed.** A school register, signed itinerary or contemporaneous letter naming both visitors could resolve the question. The [Spangler investigation](data/Kowloon-11621-Spangler-1978-fontes.csv) also distinguishes references to other years and locations.
 
+[Compare the evidence for October 24–30](data/Kowloon-October-1978.csv) · [See the photographs](https://fabio-adl.github.io/milo-sawvel/#en-china)
+
+- The [1978 statistical report, p. 23](https://documents.adventistarchives.org/Statistics/ASR/ASR1978.pdf#page=23) lists 842 students at Kowloon and 711 at Hong Kong Sam Yuk Secondary School. The [education survey, p. 82](https://education.adventist.org/wp-content/uploads/2017/10/World-Patterns-of-Seventh-day-Adventist-Education-GC-EDU-1993.pdf#page=83) distinguishes 52 Boundary Street from the schools on Ventris Road and Clear Water Bay Road. The 1978 accreditation entries give no date for a visit.
+- The [October 26](https://documents.adventistarchives.org/Minutes/GCC/GCC1978-10b.pdf#page=71) and [November 2](https://documents.adventistarchives.org/Minutes/GCC/GCC1978-11.pdf#page=1) attendance lists omit both names. [November 30](https://documents.adventistarchives.org/Minutes/GCC/GCC1978-11.pdf#page=21) lists M. C. Sawvel as present. These records leave the route after Sarawak unresolved.
+- Read the right-hand columns of pages 7 and 10 of Donato’s report. The [ADL text](https://new.adventistdigitallibrary.org/node/69477/ocr) interleaves those columns with another article about a November communications seminar.
+
 ### Kenya, 1990 and 1991
 
 [Series dates](data/Quenia-Datas-por-serie.csv) place groups 9, 10, 11 and 33 in 1990 and groups 37, 39, 40 and 41 in 1991. Group 36 spans both years. Group 75 carries April 1991. October 1994 appears as a processing date on several groups. Compare the [logs for 74 and 75](data/Sawvel-74-75.csv) with the [Noel sources](data/Sawvel-Noel-Fontes.csv) before assigning authorship. [Nyaburi project records](data/Nyaburi-1990-La-Sierra.csv) leave Sawvel’s participation and any role accompanying La Sierra students unresolved.
@@ -36,7 +42,7 @@ The tables retain original Portuguese field names and research notes where appli
 
 | Table | Records |
 | --- | ---: |
-| [Bibliografia-Sawvel.csv](data/Bibliografia-Sawvel.csv) | 192 |
+| [Bibliografia-Sawvel.csv](data/Bibliografia-Sawvel.csv) | 198 |
 | [Cruzamento-Sawvel.csv](data/Cruzamento-Sawvel.csv) | 130 |
 | [Inventario-Sawvel.csv](data/Inventario-Sawvel.csv) | 2,891 |
 | [Metadados-Sawvel-001-072.csv](data/Metadados-Sawvel-001-072.csv) | 1,175 |
@@ -52,6 +58,7 @@ The tables retain original Portuguese field names and research notes where appli
 
 | Table | Records |
 | --- | ---: |
+| [Kowloon-October-1978.csv](data/Kowloon-October-1978.csv) | 12 |
 | [Kowloon-11526-McFarland-1978-fontes.csv](data/Kowloon-11526-McFarland-1978-fontes.csv) | 47 |
 | [Kowloon-11621-Spangler-1978-fontes.csv](data/Kowloon-11621-Spangler-1978-fontes.csv) | 30 |
 | [Kowloon-13226-1978-fontes.csv](data/Kowloon-13226-1978-fontes.csv) | 14 |

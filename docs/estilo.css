@@ -157,3 +157,13 @@ footer a:last-child{text-align:right}
 @media(max-width:950px){header{--mast:78px}#menu{min-width:32px;min-height:42px;align-items:center;justify-content:center}}
 @media(max-width:620px){header{--mast:68px}.head{gap:9px}.head .langs select{width:6.6rem}.adl-header{width:216px}.adl-white,.casehead .adl-white{width:134px}footer a:first-child{flex:0 0 130px}}
 @media(max-width:390px){.head{padding-inline:3.5vw;gap:6px}.head .langs select{font-size:.84rem;width:5.88rem;padding-left:6px;padding-right:16px}.head .langs::after{right:7px}.head #menu{min-width:27px}}
+
+/* Sheet 047 */
+#china .pictures img{object-fit:contain;max-height:580px}
+#china .extras:first-of-type,#china .extras:has([data-key="c1258"]){grid-template-columns:repeat(2,minmax(0,1fr))}
+#china .extras:last-of-type{grid-template-columns:repeat(4,minmax(0,1fr))}
+#china .kowloon-date .sources{margin-top:14px}
+#china .travelers{margin-bottom:0}
+#china .essay>a+br+a{margin-top:.35em}
+@media(min-width:851px){#china .layout{align-items:start}#china figure{position:sticky;top:24px}}
+@media(max-width:540px){#china .extras:last-of-type{grid-template-columns:repeat(2,minmax(0,1fr))}}

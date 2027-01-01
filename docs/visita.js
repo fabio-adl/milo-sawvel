@@ -309,10 +309,10 @@ const labels={
   "Les liens ADL ouvrent l’Adventist Digital Library. Utilisez la pagination imprimée. Certaines dates du catalogue diffèrent d’un jour des dates imprimées.",
   "ADL-Links öffnen die Adventist Digital Library. Maßgeblich sind die gedruckten Seitenzahlen. Manche Katalogdaten weichen um einen Tag vom Druckdatum ab."
  ],
- "Browse all 106 sources": [
-  "Consultar las 106 fuentes",
-  "Voir les 106 sources",
-  "Alle 106 Quellen anzeigen"
+ "Browse all 112 sources": [
+  "Consultar las 112 fuentes",
+  "Voir les 112 sources",
+  "Alle 112 Quellen anzeigen"
  ],
  "Back to top": [
   "Volver al inicio",
@@ -1099,6 +1099,69 @@ function noelFlight(){
  const crew=[['Dan Walter',pilot],['Milo Sawvel',local('Club director','Diretor do clube','Director del club','Directeur du club','Pfadfinderleiter')],['Robert Noel',counselor],['Marvin Halvorsen',counselor]];
  return '<div class="flight63"><div class="fhead"><span>Michigan</span><span>'+date('1963-03-10')+'</span></div><svg viewBox="0 0 440 88" aria-hidden="true" fill="none"><path d="M10 70 Q98 77 160 39 T430 10" stroke="#afc9cc" stroke-dasharray="4 6" stroke-width="1.5"/><circle cx="9" cy="70" r="5" fill="#f1d5a9"/><circle cx="430" cy="10" r="5" fill="#f1d5a9"/><path transform="translate(216 16) rotate(-12)" d="M39 0 Q36 -5 25 -5 L8 -5 L-12 -34 L-21 -34 L-9 -5 L-29 -3 L-36 -13 H-41 L-38 0 L-41 13 H-36 L-29 3 L-9 5 L-21 34 H-12 L8 5 L25 5 Q36 5 39 0" fill="#f1d5a9"/></svg><h3>Camp Au Sable</h3><div class="airframe">Cessna 172</div><ul>'+crew.map(([name,role])=>'<li><span>'+name+'</span><small>'+role+'</small></li>').join('')+'</ul><div class="fref">Lake Union Herald &nbsp; · &nbsp; '+date('1963-03-26')+' &nbsp; · &nbsp; '+(lang===4?'S.':'p.')+' 11</div></div>';
 }
+const kowloonText = [
+ [
+  "24–30 de outubro de 1978 · Visita sem confirmação",
+  "October 24–30, 1978 · Visit unconfirmed",
+  "24–30 de octubre de 1978 · Visita sin confirmar",
+  "24–30 octobre 1978 · Visite à confirmer",
+  "24.–30. Oktober 1978 · Besuch unbestätigt"
+ ],
+ [
+  "Bernie Donato relata que Milo Sawvel e Winston De Haven participaram das oficinas de temperança de 13 a 23 de outubro. A última região citada é Sarawak. A Associação Geral autorizou a viagem de Sawvel até 30 de outubro. Nenhuma das duas fontes situa os dois na escola de Kowloon nos sete dias seguintes às oficinas.",
+  "Bernie Donato places Milo Sawvel and Winston De Haven together at temperance workshops on October 13–23. Sarawak is the last stop he names. The General Conference authorized Sawvel’s travel through October 30. Neither record places the two men at the school in the seven days after the workshops.",
+  "Bernie Donato sitúa a Milo Sawvel y Winston De Haven en los talleres de temperancia del 13 al 23 de octubre. La última parada que menciona es Sarawak. La Asociación General autorizó el viaje de Sawvel hasta el 30 de octubre. Ninguna de las dos fuentes sitúa a ambos en la escuela en los siete días siguientes a los talleres.",
+  "Selon Bernie Donato, Milo Sawvel et Winston De Haven ont participé ensemble aux ateliers de tempérance du 13 au 23 octobre. La dernière étape citée est le Sarawak. La Conférence générale a autorisé le voyage de Sawvel jusqu’au 30 octobre. Aucun de ces deux documents ne situe les deux hommes à l’école dans les sept jours suivant les ateliers.",
+  "Bernie Donato berichtet, dass Milo Sawvel und Winston De Haven vom 13. bis 23. Oktober gemeinsam Seminare zur Suchtprävention hielten. Als letzte Station nennt er Sarawak. Die Generalkonferenz genehmigte Sawvels Reise bis zum 30. Oktober. Keine der beiden Quellen belegt, dass die beiden Männer in den folgenden sieben Tagen die Schule besuchten."
+ ],
+ [
+  "Conferir as atas e os registros escolares",
+  "Check the minutes and school records",
+  "Consultar las actas y los registros escolares",
+  "Consulter les procès-verbaux et les registres scolaires",
+  "Protokolle und Schulunterlagen einsehen"
+ ],
+ [
+  "As listas de presença de 26 de outubro e 2 de novembro omitem os dois nomes. A de 30 de novembro inclui M. C. Sawvel. Essas listas deixam em aberto onde eles estavam na última semana de outubro.",
+  "Neither name appears on the October 26 or November 2 attendance lists. The November 30 list includes M. C. Sawvel. The lists leave both men’s whereabouts in late October open.",
+  "Ninguno de los dos figura en las listas de asistencia del 26 de octubre y del 2 de noviembre. M. C. Sawvel figura en la del 30 de noviembre. Las listas dejan abierta la cuestión de dónde estaban a finales de octubre.",
+  "Les deux noms sont absents des listes de présence du 26 octobre et du 2 novembre. M. C. Sawvel figure sur celle du 30 novembre. Ces listes laissent ouverte la question de leur présence à Hong Kong fin octobre.",
+  "In den Anwesenheitslisten vom 26. Oktober und 2. November fehlen beide Namen. Am 30. November ist M. C. Sawvel aufgeführt. Wo die beiden Ende Oktober waren, bleibt offen."
+ ],
+ [
+  "O relatório de 1978 registra 842 alunos e 33 professores em Kowloon. O levantamento de 1993 distingue a escola de outras duas com nomes semelhantes e registra o credenciamento de 1978. Um livro de visitantes ou programa escolar datado com os dois nomes ajudaria a esclarecer a visita.",
+  "The 1978 report lists 842 students and 33 teachers at Kowloon. The 1993 survey distinguishes this school from two similarly named schools and records its 1978 accreditation. A dated guest register or school program naming both visitors could settle the question.",
+  "El informe de 1978 registra 842 alumnos y 33 docentes en Kowloon. El estudio de 1993 distingue esta escuela de otras dos con nombres parecidos y registra su acreditación en 1978. Un libro de visitas o un programa escolar con fecha y ambos nombres podría aclarar la cuestión.",
+  "Le rapport de 1978 recense 842 élèves et 33 enseignants à Kowloon. L’étude de 1993 distingue cette école de deux autres aux noms proches et signale son accréditation en 1978. Un registre de visiteurs ou un programme scolaire daté portant les deux noms pourrait éclaircir la question.",
+  "Der Bericht von 1978 nennt 842 Schüler und 33 Lehrkräfte in Kowloon. Die Übersicht von 1993 unterscheidet die Schule von zwei ähnlich benannten Einrichtungen und nennt 1978 als Jahr der Akkreditierung. Ein datierter Eintrag im Gästebuch oder ein Schulprogramm mit beiden Namen könnte die Frage klären."
+ ],
+ [
+  "Examinar a pista de Kowloon →",
+  "Explore the Kowloon photographs →",
+  "Ver las fotos de Kowloon →",
+  "Voir les photos de Kowloon →",
+  "Fotos aus Kowloon ansehen →"
+ ],
+ [
+  "A série China · junho de 1992",
+  "The China series · June 1992",
+  "La serie China · junio de 1992",
+  "La série China · juin 1992",
+  "Die Serie China · Juni 1992"
+ ],
+ [
+  "Voltar às oficinas de 1978 →",
+  "Back to the 1978 workshops →",
+  "Volver a los talleres de 1978 →",
+  "Retour aux ateliers de 1978 →",
+  "Zurück zu den Seminaren von 1978 →"
+ ]
+];
+function kowloonRecord(){
+ const cite=i=>source(i);
+ return '<div class="analysis kowloon-date"><strong>'+s(kowloonText[0])+'</strong><p>'+s(kowloonText[1])+'</p><div class="sources">'+cite(130)+cite(218)+'</div></div>'+
+ '<details class="travelers" id="kowloon-records"><summary>'+s(kowloonText[2])+'</summary><p>'+s(kowloonText[3])+'</p><div class="sources">'+[219,220,221].map(cite).join('')+'</div><p>'+s(kowloonText[4])+'</p><div class="sources">'+[217,222,223].map(cite).join('')+'</div></details>';
+}
 function chapter(a){
  const [place,h,p,n]=a.t.map(s), m=a.m, yr=a.y;
  let gallery='';
@@ -1113,7 +1176,7 @@ function chapter(a){
  }else if(yr==='nepal'){
  gallery+=groupShots(m.slice(1,5),m,t('Hospital, mapa e roteiro','Hospital, map and itinerary'))+groupShots(m.slice(5),m,t("Nepal · datas de revelação","Nepal \u00b7 processing dates"))
  }else if(yr==='china'){
- gallery+=groupShots(m.slice(8),m,t("Kowloon · folha 047, série Korea","Kowloon \u00b7 sheet 047, Korea series"))+groupShots(m.slice(1,5),m,t('Marcos de Hong Kong','Hong Kong landmarks'))+groupShots(m.slice(5,8),m,t('Outras cenas da série China','Other scenes from the China series'))
+ gallery+=groupShots(m.slice(1,3),m,t("Kowloon · folha 047, série Korea","Kowloon \u00b7 sheet 047, Korea series"))+groupShots(m.slice(3,7),m,s(kowloonText[6]))+groupShots(m.slice(7),m,t('Outras cenas da série China','Other scenes from the China series'))
  }else if(yr==='1978'){
  gallery+=groupShots(m.slice(1,4),m,t("Busan, Bacolod e General Santos","Busan, Bacolod and General Santos"))+groupShots(m.slice(4,8),m,t('Filipinas e série Bangkok','Philippines and Bangkok series'))+groupShots(m.slice(8,12),m,t('Série Singapore-78 · escola em Sabah','Singapore-78 series · school in Sabah'))+groupShots(m.slice(12),m,t('Na imprensa · Sudeste Asiático e Tennessee','In print · Southeast Asia and Tennessee'))
  }else if(yr==='1981'){
@@ -1124,7 +1187,7 @@ function chapter(a){
  if(m.length>6)gallery=gallery.replace('</div>','</div><figcaption>'+caption(m[0])+'</figcaption>');
  }
  return '<article id="'+(a.k>=8&&a.k<=10?yr:anchorCode(a))+'" class="entry '+(a.k===3?'special':'')+'"><div class="layout">'+
- '<div class="essay"><div class="dateline"><span>'+(a.k>=8&&a.k<=10?region(yr):yr)+'</span><b>'+place+'</b></div><h2>'+h+'</h2><p>'+p+'</p>'+(yr==='1963'?link('kenya1991',local('The Noels in Kenya →','Os Noel no Quênia →','Los Noel en Kenia →','Les Noel au Kenya →','Die Noels in Kenia →')):yr==='china'?link('y1963',local('Sawvel and Noel in 1963 →','Sawvel e Noel em 1963 →','Sawvel y Noel en 1963 →','Sawvel et Noel en 1963 →','Sawvel und Noel 1963 →')):yr==='quenia'?link('y1990',t('Ver o Quênia em 1990 e 1991 →','Explore Kenya in 1990 and 1991 →')):a.id==='y1990'?link('kenya36',t('Continuar pela série 36 →','Continue to set 36 →')):a.id==='kenya36'?link('kenya1991',t('Ver o Quênia em 1991 →','Explore Kenya in 1991 →')):a.id==='kenya1991'?link('quenia',t('Consultar o congresso de 1982 →','Explore the 1982 congress →')):yr==='1972'?link('nepal',t('Consultar o roteiro e o mapa do Nepal →','Explore the itinerary and the Nepal map →')):yr==='1982'?link('quenia',t('Ver a pesquisa sobre Nairóbi →','Explore the Nairobi research →')):'')+'<div class="analysis"><strong>'+(a.k===11?t('Tomada e revelação','Photography and processing'):kind(a.k))+'</strong><p>'+n+'</p></div>'+(yr==='china'?'<p class="caseextra">'+t('A partir de 7 de janeiro de 1992, os chefes de departamento passaram a decidir sobre os pedidos de serviço no exterior. Uma viagem poderia ser aprovada sem votação nominal da Comissão da Associação Geral.','From January 7, 1992, department heads decided on requests for overseas service. A trip could be approved without an individual vote by the General Conference Committee.')+'</p>':'')+(a.id==='y1990'?kenyaRecord():'')+'<div class="sources">'+(a.id==='y1990'?a.r.slice(0,4):a.r).map(i=>source(i)).join('')+'</div></div>'+
+ '<div class="essay"><div class="dateline"><span>'+(a.k>=8&&a.k<=10?region(yr):yr)+'</span><b>'+place+'</b></div><h2>'+h+'</h2><p>'+p+'</p>'+(yr==='1978'?link('china',s(kowloonText[5])):yr==='1963'?link('kenya1991',local('The Noels in Kenya →','Os Noel no Quênia →','Los Noel en Kenia →','Les Noel au Kenya →','Die Noels in Kenia →')):yr==='china'?kowloonRecord()+link('y1978',s(kowloonText[7]))+'<br>'+link('y1963',local('Sawvel and Noel in 1963 →','Sawvel e Noel em 1963 →','Sawvel y Noel en 1963 →','Sawvel et Noel en 1963 →','Sawvel und Noel 1963 →')):yr==='quenia'?link('y1990',t('Ver o Quênia em 1990 e 1991 →','Explore Kenya in 1990 and 1991 →')):a.id==='y1990'?link('kenya36',t('Continuar pela série 36 →','Continue to set 36 →')):a.id==='kenya36'?link('kenya1991',t('Ver o Quênia em 1991 →','Explore Kenya in 1991 →')):a.id==='kenya1991'?link('quenia',t('Consultar o congresso de 1982 →','Explore the 1982 congress →')):yr==='1972'?link('nepal',t('Consultar o roteiro e o mapa do Nepal →','Explore the itinerary and the Nepal map →')):yr==='1982'?link('quenia',t('Ver a pesquisa sobre Nairóbi →','Explore the Nairobi research →')):'')+'<div class="analysis"><strong>'+(a.k===11?t('Tomada e revelação','Photography and processing'):yr==='china'?s(kowloonText[6]):kind(a.k))+'</strong><p>'+n+'</p></div>'+(yr==='china'?'<p class="caseextra">'+t('A partir de 7 de janeiro de 1992, os chefes de departamento passaram a decidir sobre os pedidos de serviço no exterior. Uma viagem poderia ser aprovada sem votação nominal da Comissão da Associação Geral.','From January 7, 1992, department heads decided on requests for overseas service. A trip could be approved without an individual vote by the General Conference Committee.')+'</p>':'')+(a.id==='y1990'?kenyaRecord():'')+'<div class="sources">'+(a.id==='y1990'?a.r.slice(0,4):yr==='china'?a.r.slice(1):a.r).map(i=>source(i)).join('')+'</div></div>'+
  '<figure>'+gallery+(m.length&&m.length<=6?'<figcaption>'+caption(m[0])+(yr==='1979'?t(' À direita, a foto publicada em maio.',' At right, the photograph published in May.'):'')+'</figcaption>':'')+'</figure></div></article>'
 }
 function paint(){
@@ -1159,13 +1222,13 @@ ${research.map(chapter).join('')}</section>
  <p>${t('Acervo fotográfico do Center for Adventist Research e digitalizações locais. A autoria individual dos slides permanece em estudo. Algumas imagens aparecem espelhadas ou giradas para facilitar a leitura. Os originais foram preservados. As legendas ampliadas identificam os periódicos e os fotógrafos conhecidos.','Photographs from the Center for Adventist Research and local scans. Individual slide authorship remains under study. Some views are mirrored or rotated for readability. Originals are preserved. Enlarged views credit the publications and known photographers.')}</p>
  <p>${t('Os links ADL abrem a Adventist Digital Library. Para localizar a página, use a numeração impressa. Em algumas edições, a data do catálogo difere em um dia da data impressa.','ADL links open the Adventist Digital Library. Use the printed page numbers. Some catalog dates differ by a day from the dates printed in the issues.')}</p>
  <p class="catalog">${local('Open any image to see its source. Slides marked “ADL record pending” are being cataloged. Collection credits are provisional.','Abra qualquer imagem para consultar a fonte. Os slides marcados com “Registro na ADL em preparação” estão em catalogação. Os créditos da coleção são provisórios.','Abra una imagen para ver su fuente. Las diapositivas con ficha de la ADL en preparación están en catalogación. Los créditos de la colección son provisionales.','Ouvrez une image pour en consulter la source. Les diapositives signalées par « Notice ADL en préparation » sont en cours de catalogage. Les crédits de la collection sont provisoires.','Öffnen Sie ein Bild, um die Quelle zu sehen. Dias mit dem Hinweis „ADL-Eintrag in Vorbereitung“ werden katalogisiert. Die Sammlungsangaben sind vorläufig.')}</p>
-<details><summary>${t('Consultar as 106 fontes','Browse all 106 sources')}</summary>${Object.keys(refs).sort((i,j)=>refs[i][1].localeCompare(refs[j][1])).map(i=>source(i,true)).join('')}</details></div>
+<details><summary>${t('Consultar as 112 fontes','Browse all 112 sources')}</summary>${Object.keys(refs).sort((i,j)=>refs[i][1].localeCompare(refs[j][1])).map(i=>source(i,true)).join('')}</details></div>
  </section></main><footer><a href="${url('inicio')}"><img class="adl-white" src="adl-white.png" width="1372" height="427" alt="Adventist Digital Library"></a>${link('inicio',t('Voltar ao início','Back to top'))}</footer>`;
  document.querySelector('meta[name=description]').content=$('.intro p').textContent;
  $('#railLanguage').onchange=$('#language').onchange=e=>{
    const target=all('#inicio,#linha .entry,#pesquisa,#pesquisa .entry,#album,#fontes').filter(el=>el.getBoundingClientRect().top<=innerHeight*.32).at(-1);
-   const id=e.target.id==='railLanguage'&&target?.id==='inicio'?'linha':target?.id||idNow(), expanded=$('#fontes details').open, namesOpen=$('.travelers').open;
-   lang=Number(e.target.value);history.pushState(null,'',url(id));paint();$('#fontes details').open=expanded;$('.travelers').open=namesOpen;go(id);
+   const id=e.target.id==='railLanguage'&&target?.id==='inicio'?'linha':target?.id||idNow(), expanded=$('#fontes details').open, namesOpen=$('#y1990 .travelers').open, hkOpen=$('#kowloon-records').open;
+   lang=Number(e.target.value);history.pushState(null,'',url(id));paint();$('#fontes details').open=expanded;$('#y1990 .travelers').open=namesOpen;$('#kowloon-records').open=hkOpen;go(id);
  };
  active=-1;showCover();updateRail()
 }

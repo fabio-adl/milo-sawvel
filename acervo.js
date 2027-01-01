@@ -56,6 +56,9 @@ const research=[
    172
   ],
   "m": [
+   "c1257",
+   "c1258",
+   "c1265",
    "c421",
    "c415",
    "c422",
@@ -63,10 +66,7 @@ const research=[
    "c416",
    "c404",
    "c433",
-   "c437",
-   "c1257",
-   "c1258",
-   "c1265"
+   "c437"
   ],
   "t": [
    [
@@ -77,18 +77,18 @@ const research=[
     "Kowloon 1978 und die Serie von 1992"
    ],
    [
-    "Hong Kong em duas séries",
-    "Hong Kong in two series",
-    "Hong Kong en dos series",
-    "Hong Kong dans deux séries",
-    "Hongkong in zwei Serien"
+    "Quem visitou a escola de Kowloon?",
+    "Who visited the school in Kowloon?",
+    "¿Quién visitó la escuela de Kowloon?",
+    "Qui a visité l’école de Kowloon ?",
+    "Wer besuchte die Schule in Kowloon?"
    ],
    [
-    "Na folha 047, arquivada como Korea, o nome Hong Kong está riscado no envelope. As fotos mostram a escola Sam Yuk e a igreja adventista de Kowloon. As molduras indicam dezembro de 1978. O anuário situa a escola em 52 Boundary Street.",
-    "On sheet 047, filed under Korea, someone crossed out Hong Kong on the envelope. The photographs show Kowloon Sam Yuk Middle School and the Kowloon Adventist church. The mounts bear December 1978 stamps. The Yearbook places the school at 52 Boundary Street.",
-    "En la hoja 047 de la serie Korea, Hong Kong aparece tachado en el sobre. Las fotos muestran la escuela Sam Yuk y la iglesia adventista de Kowloon. Los marcos llevan sellos de diciembre de 1978. El anuario sitúa la escuela en 52 Boundary Street.",
-    "Sur la feuille 047 de la série Korea, Hong Kong est barré sur l’enveloppe. Les photos montrent l’école Sam Yuk et l’église adventiste de Kowloon. Les montures portent un cachet de décembre 1978. L’annuaire situe l’école au 52 Boundary Street.",
-    "Auf dem Umschlag zu Blatt 047 der Serie Korea ist Hongkong durchgestrichen. Die Bilder zeigen die Sam Yuk Middle School und die Adventgemeinde in Kowloon. Die Rahmen tragen Stempel vom Dezember 1978. Das Jahrbuch nennt 52 Boundary Street als Schuladresse."
+    "Cinco alunos posam em frente à Kowloon Sam Yuk Middle School. O anuário de 1978 situa a escola em 52 Boundary Street. Na ficha 047, arquivada na série Korea, o quadro 36 mostra a escola e o 35, a placa da igreja. O carimbo DEC 78 W1 nas duas molduras indica o mês da revelação.",
+    "Five students pose outside Kowloon Sam Yuk Middle School. The 1978 Yearbook places the school at 52 Boundary Street. On sheet 047, filed under Korea, frame 36 shows the school and frame 35 shows the church plaque. The DEC 78 W1 stamp on both mounts dates the processing.",
+    "Cinco alumnos posan frente a la Kowloon Sam Yuk Middle School. El anuario de 1978 sitúa la escuela en 52 Boundary Street. En la ficha 047, archivada en la serie Korea, el fotograma 36 muestra la escuela y el 35, la placa de la iglesia. El sello DEC 78 W1 en ambos marcos indica el mes del revelado.",
+    "Cinq élèves posent devant la Kowloon Sam Yuk Middle School. L’annuaire de 1978 situe l’école au 52 Boundary Street. Sur la fiche 047, classée dans la série Korea, la vue 36 montre l’école et la vue 35 la plaque de l’église. Le cachet DEC 78 W1 sur les deux montures indique le mois du développement.",
+    "Fünf Schüler stehen vor der Kowloon Sam Yuk Middle School. Das Jahrbuch von 1978 nennt die Adresse 52 Boundary Street. Auf Blatt 047 der Serie Korea zeigt Bild 36 die Schule und Bild 35 die Gedenktafel der Kirche. Der Stempel DEC 78 W1 auf beiden Rahmen gibt den Monat der Filmentwicklung an."
    ],
    [
     "Na série China, a etiqueta reúne Hong Kong, São Francisco e Monterey sob “6-92”. Os quadros 19 e 31 trazem AUG 92. O grupo continua sem identificação. As fichas não revelam quem fotografou nem confirmam que Sawvel ou os Noel estiveram nesses locais.",
@@ -3095,5 +3095,47 @@ const research=[
   "Kowloon Sam Yuk Middle School · Busan Adventist Hospital",
   "https://new.adventistdigitallibrary.org/islandora/seventh-day-adventist-yearbook-january-1-1978",
   "https://documents.adventistarchives.org/Yearbooks/YB1978.pdf#page=355"
+ ],
+ "218": [
+  "General Conference Committee",
+  "1978-01-05",
+  "78-5",
+  "Overseas Travel · M. C. Sawvel · Far Eastern Division",
+  "https://documents.adventistarchives.org/Minutes/GCC/GCC1978-01.pdf#page=5"
+ ],
+ "219": [
+  "General Conference Committee",
+  "1978-10-26",
+  "78-393",
+  "Members Present and Others Present",
+  "https://documents.adventistarchives.org/Minutes/GCC/GCC1978-10b.pdf#page=71"
+ ],
+ "220": [
+  "General Conference Committee",
+  "1978-11-02",
+  "78-403",
+  "Members Present and Others Present",
+  "https://documents.adventistarchives.org/Minutes/GCC/GCC1978-11.pdf#page=1"
+ ],
+ "221": [
+  "General Conference Committee",
+  "1978-11-30",
+  "78-425",
+  "Members Present · M. C. Sawvel",
+  "https://documents.adventistarchives.org/Minutes/GCC/GCC1978-11.pdf#page=21"
+ ],
+ "222": [
+  "Annual Statistical Report",
+  "1978",
+  "23",
+  "Secondary Schools · Far Eastern Division",
+  "https://documents.adventistarchives.org/Statistics/ASR/ASR1978.pdf#page=23"
+ ],
+ "223": [
+  "General Conference Department of Education",
+  "1993",
+  "82",
+  "World Patterns of Seventh-day Adventist Education · Hong Kong",
+  "https://education.adventist.org/wp-content/uploads/2017/10/World-Patterns-of-Seventh-day-Adventist-Education-GC-EDU-1993.pdf#page=83"
  ]
 };
